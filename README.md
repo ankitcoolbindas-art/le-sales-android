@@ -27,6 +27,9 @@ Outputs a sideload APK and a Play AAB (see PLAY_RELEASE.md). Needs JDK 21, Andro
 signed with the same key). Bump `versionCode`/`versionName` in `android/app/build.gradle` for each release.
 
 
+## v1.3.0 (versionCode 4)
+- **Attendance reminders:** a local notification at 9:45 AM if the salesperson has not checked in, and at 7:00 PM if they have checked in but not checked out. Sundays are skipped. The web app cancels today's reminder once attendance is marked. Needs this APK (v1.3.0); iPhone and the Safari web app get an in-app banner only.
+
 ## v1.2.0 (versionCode 3)
 - **Back button:** the phone Back key no longer closes the app immediately. It closes an open modal, camera, sheet or lightbox first, then goes to the previous screen. On the home / dashboard / today screen it shows "Press back again to exit" and exits only on a second press within 2 seconds. Staff must install this APK (a web-only update is not enough).
 

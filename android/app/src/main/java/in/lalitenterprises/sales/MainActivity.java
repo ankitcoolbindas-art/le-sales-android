@@ -19,6 +19,7 @@ public class MainActivity extends BridgeActivity {
                 handleBack();
             }
         });
+        Reminders.schedule(this);
     }
 
     private void handleBack() {

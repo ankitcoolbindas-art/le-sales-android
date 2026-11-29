@@ -80,6 +80,22 @@ public class LENativePlugin extends Plugin {
     }
 
     @PluginMethod
+    public void setAttendanceState(PluginCall call) {
+        Reminders.saveState(getContext(), call.getString("date"), call.getString("status"));
+        Reminders.schedule(getContext());
+        call.resolve();
+    }
+
+    @PluginMethod
+    public void scheduleReminders(PluginCall call) {
+        if (Build.VERSION.SDK_INT >= 33 && !granted(Manifest.permission.POST_NOTIFICATIONS)) {
+            ActivityCompat.requestPermissions(getActivity(), new String[]{Manifest.permission.POST_NOTIFICATIONS}, 7101);
+        }
+        Reminders.schedule(getContext());
+        call.resolve();
+    }
+
+    @PluginMethod
     public void requestForegroundLocation(PluginCall call) {
         ActivityCompat.requestPermissions(getActivity(), new String[]{Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION}, 7102);
         call.resolve();

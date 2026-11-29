@@ -1,6 +1,6 @@
 # LE Sales — Google Play release (internal testing)
 
-Play developer account: **karidare.in@gmail.com** · Package: **in.lalitenterprises.sales** · versionCode 3 / versionName 1.2.0 (v1.1.0 = versionCode 2; v1.0.0 = versionCode 1)
+Play developer account: **karidare.in@gmail.com** · Package: **in.lalitenterprises.sales** · versionCode 4 / versionName 1.3.0 (v1.2.0 = versionCode 3; v1.1.0 = versionCode 2; v1.0.0 = versionCode 1)
 
 ## Files
 | What | Path on the build box |
@@ -84,3 +84,6 @@ Play Console changes for this version:
 
 ## v1.2.0 (versionCode 3) — upload `le-sales-play-v3.aab`
 - Back button: close overlay → previous screen → double-press to exit (see README).
+
+## v1.3.0 (versionCode 4) — upload `le-sales-play-v4.aab`
+- Attendance reminders at 9:45 AM / 7:00 PM IST (skip Sunday).
