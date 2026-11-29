@@ -14,7 +14,7 @@
       "cdn.jsdelivr.net"
     ]
   },
-  "appendUserAgent": "LESalesApp/1.1",
+  "appendUserAgent": "LESalesApp/1.2",
   "android": {
     "useLegacyBridge": true,
     "allowMixedContent": false,

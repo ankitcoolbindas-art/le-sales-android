@@ -27,6 +27,9 @@ Outputs a sideload APK and a Play AAB (see PLAY_RELEASE.md). Needs JDK 21, Andro
 signed with the same key). Bump `versionCode`/`versionName` in `android/app/build.gradle` for each release.
 
 
+## v1.2.0 (versionCode 3)
+- **Back button:** the phone Back key no longer closes the app immediately. It closes an open modal, camera, sheet or lightbox first, then goes to the previous screen. On the home / dashboard / today screen it shows "Press back again to exit" and exits only on a second press within 2 seconds. Staff must install this APK (a web-only update is not enough).
+
 ## v1.1.0 (versionCode 2)
 - **Camera:** `CAMERA` permission (camera hardware optional) → the attendance selfie uses the in-app live preview (Capacitor's WebChromeClient asks for the runtime permission). No "phone camera app" fallback in 1.1; if permission is refused the app shows *Open settings / Try again*.
 - **Fake GPS block** (`MockCheck.java`): a fix is mock if `Location.isMock()` (API 31+) / `isFromMockProvider()`; also flags known fake-GPS apps installed (`<queries>` list, no `QUERY_ALL_PACKAGES`), apps currently granted the *mock location* app-op, and legacy `Settings.Secure.ALLOW_MOCK_LOCATION`.
